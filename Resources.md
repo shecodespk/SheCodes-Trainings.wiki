@@ -21,3 +21,8 @@
 * [Chapter 7](https://www.dropbox.com/s/crzwg6lkspaqwdt/Chapter%207.rar?dl=0)
 
 * [Chapter 8](https://www.dropbox.com/s/92100l15ppwgih9/Chapter%208.rar?dl=0)
+
+
+ #HTML5 Training Sessions 
+
+* [Chapter 1](https://drive.google.com/open?id=0B1bZiSgHkd81SlFnODVpeUhmVUU)
